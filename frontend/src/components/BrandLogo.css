@@ -17,5 +17,19 @@
 .brand-logo p {
   font-size: 16px;
   margin-top: -5px;
+  margin-bottom: 2px;
   font-style: italic;
+}
+
+.brand-author {
+  display: inline-block;
+  font-size: 12px;
+  color: inherit;
+  opacity: 0.75;
+  text-decoration: none;
+}
+
+.brand-author:hover {
+  opacity: 1;
+  text-decoration: underline;
 }
